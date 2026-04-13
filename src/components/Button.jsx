@@ -8,10 +8,10 @@ const Button = ({
   const baseStyles = "inline-flex items-center justify-center font-semibold rounded-full transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2";
   
   const variants = {
-    primary: "bg-gradient-to-r from-violet-600 to-purple-600 text-white hover:from-violet-700 hover:to-purple-700 focus:ring-violet-500 shadow-lg shadow-violet-500/30",
-    secondary: "bg-white text-violet-600 border-2 border-violet-600 hover:bg-violet-50 focus:ring-violet-500",
+    primary: "bg-gradient-to-r from-emerald-600 to-teal-600 text-white hover:from-emerald-700 hover:to-teal-700 focus:ring-emerald-500 shadow-lg shadow-emerald-500/30",
+    secondary: "bg-white text-emerald-600 border-2 border-emerald-600 hover:bg-emerald-50 focus:ring-emerald-500",
     outline: "bg-transparent text-white border-2 border-white hover:bg-white/10 focus:ring-white",
-    ghost: "bg-transparent text-gray-600 hover:text-violet-600 hover:bg-violet-50"
+    ghost: "bg-transparent text-gray-600 hover:text-emerald-600 hover:bg-emerald-50"
   };
   
   const sizes = {

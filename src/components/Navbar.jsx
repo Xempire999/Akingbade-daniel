@@ -12,19 +12,19 @@ const Navbar = () => {
   }, []);
   
   const navLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'About', href: '#about' },
-    { name: 'Services', href: '#services' },
+    { name: 'Dashboard', href: '#dashboard' },
+    { name: 'Markets', href: '#markets' },
     { name: 'Portfolio', href: '#portfolio' },
-    { name: 'Contact', href: '#contact' }
+    { name: 'Trade', href: '#trade' },
+    { name: 'Account', href: '#account' }
   ];
   
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 backdrop-blur-md shadow-lg' : 'bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          <a href="#home" className="text-2xl font-bold gradient-text">
-            Our Business
+          <a href="#dashboard" className="text-2xl font-bold gradient-text">
+            TradeHub
           </a>
           
           {/* Desktop Menu */}
@@ -33,7 +33,7 @@ const Navbar = () => {
               <a 
                 key={link.name}
                 href={link.href}
-                className="text-gray-700 hover:text-violet-600 font-medium transition-colors"
+                className="text-gray-700 hover:text-emerald-600 font-medium transition-colors"
               >
                 {link.name}
               </a>
@@ -56,7 +56,7 @@ const Navbar = () => {
               <a
                 key={link.name}
                 href={link.href}
-                className="block px-4 py-3 text-gray-700 hover:bg-violet-50 hover:text-violet-600"
+                className="block px-4 py-3 text-gray-700 hover:bg-emerald-50 hover:text-emerald-600"
                 onClick={() => setIsOpen(false)}
               >
                 {link.name}

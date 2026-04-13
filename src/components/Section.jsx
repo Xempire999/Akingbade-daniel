@@ -7,7 +7,7 @@ const Section = ({
   const backgrounds = {
     white: "bg-white",
     gray: "bg-gray-50",
-    gradient: "bg-gradient-to-br from-violet-600 via-purple-600 to-pink-600 text-white",
+    gradient: "bg-gradient-to-br from-emerald-600 via-teal-600 to-cyan-600 text-white",
     dark: "bg-gray-900 text-white"
   };
   
